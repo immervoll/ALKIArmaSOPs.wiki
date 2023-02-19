@@ -1,6 +1,6 @@
 # Medical SOPs
 ## Einführung
-### Alogrithmen
+### Alogrithmen & Freigaben
 | Farbe  | Qualifikation   | 
 |-------------- | -------------- | 
 | Weiß    | keine     |
