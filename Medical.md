@@ -7,6 +7,9 @@
 ### MARCH
 ### Basismaßnahmen
 ### x - Trauma-Rea
+![Alg. Trauma Rea](https://raw.githubusercontent.com/immervoll/ALKIArmaSOPs/main/img/medical/x-TraumaRea.drawio.svg)
+im
+### x - Erstversorgung
 ### A - Verlegter Atemweg
 ### A - Pneumothorax
 ### B - Hypoxie
