@@ -1,7 +1,26 @@
 # Medical SOPs
 ## Einführung
-## Mods
-## Equipment
+### Mods
+### Equipment
+### med. Begriffe
+| Begriff  | Erklärung   |
+|-------------- | -------------- |
+| RR    | Blutdruck, bestehend aus RRsys / RRdia     |
+| sys / systolisch    | "Oberer Druck" --> aktiver Druck durch Herzschlag    |
+| dia / diastolisch    | "Unterer Druck" --> passiver Druck im System    |
+| HF    | Herzfrequenz     |
+| Bradykardie    | niedriege HF     |
+| SpO2    | Sauerstoffsättigung im Blut    |
+| Hypoxie    | O2 Mangel     |
+| Cyanose    | Blaufärbung der (u.a) Schleimhäute bei Hypoxie     |
+
+### Vitalwerte
+| Wert  | Soll   | Kritisch   |
+|-------------- | -------------- | -------------- |
+| HF / Puls    | 80 bpm     | < 60 bpm / > 100 bpm     |
+| RR    | 120/80 mmHg     | RRsys < 90 mmHg / RRsys > 160 mmHg     |
+| SpO2    | 100%     | < 90%     |
+
 ## Algorithmen
 ### xABCDE
 ### MARCH
@@ -53,8 +72,45 @@
 ![Alg. Schmerzen](https://raw.githubusercontent.com/immervoll/ALKIArmaSOPs/main/img/medical/E-Schmerzen.drawio.svg)
 ----------
 ## Medis
+Medikamente sind nach ihren primär Indikationen sortiert.
 ### Kreislauf
+| Medikament  | Indikation   | Kontraindikation   | Wirkung   |
+|-------------- | -------------- | -------------- |-------------- |
+| Adenosine    | x    | RRsys < 90, HF < 60     | ↓RR, ↓HF  |
+| Epinephrine    | Reanimation    | bei vitaler Bedrohung keine     | ↑RR, ↑HF, ↑Stamina  |
+| Norepinephrine    | x    | x     | ↑RR, ↑HF, ↓Blutung, ↓Transfusion  |
+| Phenylephrine    | Eskaltation Norepinephrine     | x     | ↑RR, ↑HF, ↓Blutung, ↓Transfusion  |
+| Nitroglycerin    | x    | x   | ↑RR, ↑HF, ↑Blutung, ↑Transfusion  |
+| Amiodarone    | Reanimation    | Bradykardie (HF < 40)  | ↓HF  |
+| Atropine    | HF < 40, CBRN    | x    | ↑HF, Antidote  |
+
 ### Schmerzen
+| Medikament  | Indikation   | Kontraindikation   | Wirkung   |
+|-------------- | -------------- | -------------- |-------------- |
+| Morphine    | Stärkste Schmerzen     | RRsys < 90, HF < 60     | ↓Schmerzen (0.8), ↓RR, ↓HF  |
+| Schmerzmittel (Tabletten)    | Schmerzen     | RRsys < 90, HF > 100     | ↓Schmerzen (0.3), ↓RR, ↑HF  |
+| Ketamine    | Stärkste Schmerzen, Narkose     | RRsys > 140, HF > 100     | ↓Schmerzen (0.8), ↑RR, ↑HF  |
+| Fentanyl    | Stärkste Schmerzen, Narkose     | RRsys < 90, HF < 60    | ↓Schmerzen (1.0), ↓RR, ↓HF  |
+| Nalbuphine    | Starke Schmerzen    | RRsys < 90, HF < 60    | ↓Schmerzen (0.6), ↓RR, ↓HF  |
+| Etomidate | Schmerzen, Narkoseeinleitung | HR < 60 | ↓HF, ↓Schmerzen (?.?), ↓Bewusstsein
 ### Performance
+| Medikament  | Indikation   | Kontraindikation   | Wirkung   |
+|-------------- | -------------- | -------------- |-------------- |
+| Caffeine    | x     | HF > 100     | ↑HF, ↑Stamina  |
+| Pervitin    | x     | HF > 100     | ↑RR, ↑HF, ↑Stamina, ↑StaminaDrain, ↓Schmerzen (0.5), Schwindel  |
 ### Infusionen
+| Medikament  | Indikation   | Kontraindikation   | Wirkung   |
+|-------------- | -------------- | -------------- |-------------- |
+| NaCl / Saline    | RRsys < 110    | RRsys < 90 | ↑RR|
+| Plasma    | RRsys < 100    | RRsys < 70 | ↑RR|
+| Blut (O-)    | RRsys < 80    | x | ↑RR|
 ### Anderes
+| Medikament  | Indikation   | Kontraindikation   | Wirkung   |
+|-------------- | -------------- | -------------- |-------------- |
+| Ammonium Carbonate    | Bewusstlosigkeit     | Fehlender Kreislauf     | ↑HF  |
+| TXA    | Starke Blutung     | x     | deaktiviert |
+| EACA    | Multiple Wunden    | x     | Näht Wunden über Zeit |
+| Lidocaine    | Narkose, Reanimation    | x  | Erhöht AED Wirksamkeit, Unterdrückt Schmerzen während OP  |
+| Naloxone    | Überdosis: Morphine/Fentanyl/Nalbuphine    | x  | 1:1 Antidote  |
+| Flumazenil    | Narkoseaufhebung    | x  | Entfernt die Sedierung  |
+| Lorazepam    | Narkose   | Bradykardie, RRsys < 90  | Sediert Patienten  |
