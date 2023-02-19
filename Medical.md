@@ -1,5 +1,13 @@
 # Medical SOPs
 ## Einführung
+### Alogrithmen
+| Farbe  | Qualifikation   | 
+|-------------- | -------------- | 
+| Weiß    | keine     |
+| Gelb    | Ersthelfer     |
+| Orange    | Sanitäter     |
+| Rot    | Feldarzt     |
+
 ### Mods
 ### Equipment
 ### med. Begriffe
