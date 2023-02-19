@@ -6,9 +6,13 @@
 ### xABCDE
 ### MARCH
 ### Basismaßnahmen
+![Alg. Basis Maßnahmen](https://raw.githubusercontent.com/immervoll/ALKIArmaSOPs/main/img/medical/Basisma%C3%9Fnahmen.drawio.svg)
+----------
 ### x - Trauma-Rea
 ![Alg. Trauma Rea](https://raw.githubusercontent.com/immervoll/ALKIArmaSOPs/main/img/medical/x-TraumaRea.drawio.svg)
-im
+> **ROSC** :
+> **R**eturn **O**f **S**pontaneus **C**irculation --> Es besteht ein Spontankreislauf = Erfolgreiche Reanimation
+----------
 ### x - Erstversorgung
 ### A - Verlegter Atemweg
 ### A - Pneumothorax
