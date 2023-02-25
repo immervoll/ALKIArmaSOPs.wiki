@@ -6,7 +6,7 @@
 | Weiß    | keine     |
 | Gelb    | Ersthelfer     |
 | Orange    | Sanitäter     |
-| Rot    | Feldarzt     |
+| Rot    | Feldarzt/San+     |
 
 ### Mods
 | Mod  | Link   | 
