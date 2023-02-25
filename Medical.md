@@ -9,7 +9,11 @@
 | Rot    | Feldarzt     |
 
 ### Mods
-### Equipment
+| Mod  | Link   | 
+|-------------- | -------------- |
+| ACE3    | [ACE3 Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=463939057)     | 
+| KAT - Advanced Medical |  [KAM Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2020940806)
+
 ### med. Begriffe
 | Begriff  | Erklärung   |
 |-------------- | -------------- |
@@ -21,6 +25,7 @@
 | SpO2    | Sauerstoffsättigung im Blut    |
 | Hypoxie    | O2 Mangel     |
 | Cyanose    | Blaufärbung der (u.a) Schleimhäute bei Hypoxie     |
+| Rea    | Kurz für Reanimation     |
 
 ### Vitalwerte
 | Wert  | Soll   | Kritisch   |
@@ -28,7 +33,26 @@
 | HF / Puls    | 80 bpm     | < 60 bpm / > 100 bpm     |
 | RR    | 120/80 mmHg     | RRsys < 90 mmHg / RRsys > 160 mmHg     |
 | SpO2    | 100%     | < 90%     |
-
+### Equipment
+| Item  | Mehrweg   | Kategorie | Funktion   |
+|-------------- | -------------- | -------------- | -------------- |
+| Chest Seal    | Nein     | Trauma     | Verschluss von penetrativen Thoraxverletzungen
+| Guedel Tubus    | Nein     | Atemwegsmanagement     | Tubus zur grundlegenden Atemwegssicherung
+| King LT / Larynx Tubus    | Nein     | Atemwegsmanagement     | Tubus zur erweiterten Atemwegssicherung
+| Field Blood Transfusion Kit    | Nein     | Trauma/Kreislauf     | Ermöglicht Blutentnahme von AI / Spielern
+| Surgical Kit   | Ja     | Trauma/OP    | Finale Wundversorgung
+| PAK   | Ja     | Trauma    | Bei Stabilen & Versorgtem Pat: Setzt Medical History zurück
+| 16g IV   | Nein     | Medis/Kreislauf    | Venöserzugang - ermöglicht Medikamenten / Flüssigkeiten gabe.
+| FAST IO  | Ja     | Trauma/Medis/Kreislauf    | Zugang über das Knochenmark, ↑Durchfluss, sehr Schmerzhaft
+| AED   | Ja     | Rea    | **A**utomatischer **E**xterner **D**efibrilator, kann ggf einen Herzryhmus wieder herstellen
+| xAED   | Ja     | Rea/Diagnostik    | Erweiterter AED mit automatischer RR & Sp02 Messung
+| Stethoskop   | Ja     | Diagnostik    | Ermöglicht abhören der Atemwege
+| Accuvac   | Ja     | Atemwegsmanagement    | Ermöglicht das absaugen von Sekret (zB Blut / Erbrochenem) aus den oberen Atemwegen
+| PulsOxy / Puls Oximeter   | Ja     | Diagnostik    | Zeigt SpO2 & Puls an
+| Knochenplatte   | Nein     | OP    | Metal Schienung am Knochen
+| Clamp   | Ja     | OP    | Ermöglicht das schließen einer Wunde
+| NPWT/Dressing vacuum   | Ja     | Trauma/OP    | PAK equivalent, nur auf ein Körperteil zur Zeit anwendbar, benötigt Sedierung
+| Retractor   | Ja     | OP    | Ermöglicht die intraoperative Eröffnung einer Wunde
 ## Algorithmen
 ### xABCDE
 ### MARCH
